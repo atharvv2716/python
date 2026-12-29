@@ -1,10 +1,3 @@
-# Applying Break Using For loop
-
-for i in range(5):
-    if(i==3):
-        break
-    print(i)
-
 
 
 print('------Applying break using while loop--------')
@@ -16,16 +9,6 @@ while(True):
         break
     print(i)
     i+=1
-
-
-print('-------- Continue Statement Start Here -------')
-
-# Applying Continue Using For loop
-
-for i in range(5):
-    if(i==3):
-        continue
-    print(i)
 
 
 

@@ -9,12 +9,10 @@ print()
 
 print('----Directly Printing Result------')
 def add_numbers(x, y):
-    """This function adds two numbers."""
     result = x + y
     return result
 
-# Function call
-print(add_numbers(5, 10))
+print(add_numbers(5, 10))   # Function call
 
 print()
 
@@ -23,12 +21,10 @@ print()
 print('-----Returning Function to the variable----')
 
 def add_numbers(x, y):
-    """This function adds two numbers."""
     result = x + y
     return result
 
-# Function call
-sum_result = add_numbers(5, 15)
+sum_result = add_numbers(5, 15)   # Function call
 print(sum_result)  # This will print "20"
 
 print()
@@ -38,11 +34,9 @@ print()
 print('-----Returning Function to the variable----')
 
 def add_numbers(x, y):
-    """This function adds two numbers."""
     add = x + y
     sub = x-y
     return add, sub
 
-# Function call
-x,y = add_numbers(5, 15)
+x,y = add_numbers(5, 15)    # Function call
 print(x,y)  # This will print "20,-10"

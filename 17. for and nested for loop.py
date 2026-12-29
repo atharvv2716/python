@@ -28,6 +28,3 @@ for i in range(1, 3):
         print(i ,'*', j ,'=', result)
     print()  # Add an empty line to separate each row
 
-x=11
-for i in range(1,11):
-    print(x,'*',i,'=',i*x)

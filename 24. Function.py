@@ -1,7 +1,6 @@
 # Defining Function without Parameter
 print('------Defining Function without Parameter-------')
 def add():
-    """This function adds two numbers."""
     x=10
     y=10
     result = x + y
@@ -20,27 +19,22 @@ y='john'
 def name(x):
     print("My Name is : ",x)
 
-# Function call
-name(y)
+name(y)    # Function call
 
 print()
 #------------------------------------------------------------------------------
 
-# Defining Function with Parameter
-print('--------Defining Function with Parameter-------')
+print('--------Defining Function with Two Parameter-------')
 def add_numbers(x, y):
-    """This function adds two numbers."""
     result = x + y
     print("Addition of 5 + 5 with parameter: ",result)
 
-# Function call
-add_numbers(5, 5)
+add_numbers(5, 5)  # Function call
 
 print()
 
 #-------------------------------------------------------------------------------
 
-# Defining multiple function and callling in one function
 print('---- Defining multiple function and callling in one function---')
 def multiply(x, y):
     print('multiplication', x * y)
