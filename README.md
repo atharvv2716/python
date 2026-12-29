@@ -180,25 +180,25 @@ Examples of a valid identifier:
 
 - \_1234
 
-2. An identifier cannot start with a digit.eg 1num.
+2. An identifier cannot start with a <strong>digit</strong>.eg 1num.
 
-3. cannot use special symbols in the identifiers name.Symbols like ( !, @, \#, $, %, . ) are invalid.eg num$1.
+3. cannot use <strong>special symbols</strong> in the identifiers name.Symbols like <strong>( !, @, \#, $, %, . )</strong> are invalid.eg num$1.
 
-4. A keyword cannot be used as an identifier. In Python, keywords are the reserved names that are built-in in Python.
+4. A keyword cannot be used as an <strong>identifier</strong>. In Python, keywords are the <strong>reserved names</strong> that are built-in in Python.
 
 <a id="section-003"></a>
 ## 📘 Constant:
 
 A constant is an identifier whose values cannot be changed throughout the execution of the program whereas variable values keep on changing.
 
-There are no constants in Python, the way they exist in C and Java.
+<strong>There are no constants in Python, the way they exist in C and Java.</strong>
 
-We can define a constant written in all capital letters separating words with \_ .But defined constants are not actually a constant just for remembering we define constants in capital letters.
+We can define a constant <strong>written in all capital letters separating words with \_</strong> .But defined constants are not actually a constant just for remembering we define constants in capital letters.
 
 <a id="section-004"></a>
 ## 📘 Variable:
 
-In python variables are considered as a tag and values are considered as objects. In python, memory is allocated to the values instead of variables. While in C and Java memory is allocated to the variable not to the values.
+In python variables are considered as a tag and values are considered as objects. In python, <strong>memory is allocated to the values instead of variables</strong>. While in C and Java memory is allocated to the variable not to the values.
 
 Every variable name should start with alphabet or underscore(\_)
 
@@ -228,14 +228,12 @@ In the above example both a and b have the same memory address because in python
 >>>200
 ```
 
-In this example first we assign value 10 to the variable a after that we assign 20 to the variable b. As we discuss, python allocates memory to the address not to the variable. As value 10 has no tag variable as variable a given the value 20, so value 10 will become useless and it will be deleted by the garbage collector in python.
+In this example first we assign value 10 to the variable <strong>a</strong> after that we assign 20 to the variable <strong>b</strong>. As we discuss, python allocates memory to the address not to the variable. As value 10 has no tag variable as variable a given the value 20, so value 10 will become useless and it will be deleted by the garbage collector in python.
 
 <a id="section-005"></a>
 ## 📘 print() function:
 
-```python
-print(*objects, sep=' ', end='\n', file=sys.stdout, flush=False)
-```
+<pre lang="python"><code><strong>print(*objects, sep=' ', end='\n', file=sys.stdout, flush=False)</strong></code></pre>
 
 file: This is an optional parameter that specifies the file where you want to print the output. By default, it's set to \`sys.stdout\`, which means it prints to the standard output (usually the console).
 
@@ -244,7 +242,7 @@ flush: This is an optional parameter that, when set to \`True\`, forces the outp
 <a id="section-006"></a>
 ## 📘 Type Conversion:
 
-In Python, data type conversion, also known as type casting, can be performed explicitly and implicitly.
+In Python, data type conversion, <strong>also known as type casting</strong>, can be performed explicitly and implicitly.
 
 <a id="section-007"></a>
 ### 🔹 1. Implicit Type Conversion (Automatic Type Conversion):
@@ -254,34 +252,34 @@ Implicit type conversion occurs automatically when Python converts one data type
 <a id="section-008"></a>
 ### 🔹 2. Explicit Type Conversion (Type Casting):
 
-Explicit type conversion, also known as type casting, involves the programmer explicitly converting one data type to another. You can use built-in functions like \`int()\`, \`float()\`, \`str()\`, and others to convert between data types. This is useful when you want to control the type conversion or when it's not happening automatically, and you want to ensure compatibility.
+Explicit type conversion, also known as type casting, <strong>involves the programmer explicitly converting one data type to another.</strong> You can use built-in functions like \`int()\`, \`float()\`, \`str()\`, and others to convert between data types. This is useful when you want to control the type conversion or when it's not happening automatically, and you want to ensure compatibility.
 
 Explicit type conversion:
 
-int(x): Converts \`x\` to an integer.
+<strong>int(x):</strong> Converts \`x\` to an integer.
 
-float(x): Converts \`x\` to a floating-point number.
+<strong>float(x):</strong> Converts \`x\` to a floating-point number.
 
-str(x): Converts \`x\` to a string.
+<strong>str(x):</strong> Converts \`x\` to a string.
 
-bool(x): Converts \`x\` to a boolean value.
+<strong>bool(x):</strong> Converts \`x\` to a boolean value.
 
-list(x): Converts \`x\` to a list.
+<strong>list(x):</strong> Converts \`x\` to a list.
 
-tuple(x): Converts \`x\` to a tuple.
+<strong>tuple(x):</strong> Converts \`x\` to a tuple.
 
-set(x): Converts \`x\` to a set.
+<strong>set(x):</strong> Converts \`x\` to a set.
 
-bin(x): Convert ‘x’ to a binary
+<strong>bin(x):</strong> Convert ‘x’ to a binary
 
 <a id="section-009"></a>
 ## 📘 input() function:
 
 In Python, you can get input from the user using the \`input()\` function.
 
-input() function always returns the user's input as a string. If you need the input in a different data type, like an integer or a float, you should perform explicit type conversion after using input().
+<strong>input() function always returns the user's input as a string.</strong> If you need the input in a different data type, like an integer or a float, you should perform <strong>explicit type conversion after using input()</strong>.
 
-It stops the flow of the program until the user input the details.
+<strong>It stops the flow of the program until the user input the details.</strong>
 
 <a id="section-010"></a>
 ## 📘 Operators:
@@ -387,19 +385,19 @@ Operator precedence : which operator executes first while execution, like BODMAS
 <a id="section-019"></a>
 ## 📘 If statement:
 
-Syntax
+<strong>Syntax</strong>
 
 ```python
 if condition:
     # Code to be executed if the condition is True
 ```
 
-If the condition is true then only the block of statements inside the if statement will be executed.
+If the condition is true then only the block of statements inside the <strong>if statement</strong> will be executed.
 
 <a id="section-020"></a>
 ## 📘 If else statement:
 
-Syntax
+<strong>Syntax</strong>
 
 ```python
 if condition:
@@ -408,12 +406,12 @@ else:
     # Code to be executed if the condition is False
 ```
 
-If the condition is true then only the block of statements inside the if statement will be executed otherwise the else part will be executed.
+If the condition is true then only the block of statements inside the <strong>if statement</strong> will be executed otherwise the <strong>else part</strong> will be executed.
 
 <a id="section-021"></a>
 ## 📘 If-elif statement:
 
-Syntax
+<strong>Syntax</strong>
 
 ```python
 if condition1:
@@ -429,16 +427,16 @@ else:
 
 The if-elif (short for "else if") statement in Python allows you to evaluate multiple conditions and execute different blocks of code based on the first condition that is True.
 
-If the condition is true then only the block of statements inside the if statement will be executed otherwise the elif part will be executed
+If the condition is <strong>true</strong> then only the block of statements inside the <strong>if statement</strong> will be executed otherwise the <strong>elif part</strong> will be executed
 
-If all conditions are false then lastly the else part will be executed.
+If <strong>all conditions are false</strong> then lastly the <strong>else part</strong> will be executed.
 
 <a id="section-022"></a>
 ## 📘 While loop:
 
 The \`while\` loop in Python is used to repeatedly execute a block of code as long as a specified condition is \`True\`.
 
-Syntax
+<strong>Syntax</strong>
 
 ```python
 while condition:
@@ -450,13 +448,13 @@ It's important to be cautious with \`while\` loops to avoid infinite loops, wher
 <a id="section-023"></a>
 ## 📘 range() function:
 
-The \`range()\` function in Python is used to generate a sequence of numbers. It is often used in combination with loops, especially with the \`for\` loop, to iterate over a sequence of numbers. The \`range()\` function can be used in three different ways:
+The \`range()\` function in Python is used to generate a sequence of numbers. It is often used in combination with loops, <strong>especially with the \`for\` loop</strong>, to <strong>iterate over a sequence of numbers</strong>. The \`range()\` function can be used in three different ways:
 
-1. range(stop): Generates a sequence of numbers from 0 up to (but not including) the specified \`stop\` value.
+1. <strong>range(stop):</strong> Generates a sequence of numbers from 0 up to (but not including) the specified \`stop\` value.
 
-2. range(start, stop): Generates a sequence of numbers from the \`start\` value up to (but not including) the \`stop\` value.
+2. <strong>range(start, stop):</strong> Generates a sequence of numbers from the \`start\` value up to (but not including) the \`stop\` value.
 
-3. range(start, stop, step): Generates a sequence of numbers starting from the \`start\` value, up to (but not including) the \`stop\` value, with the specified \`step\` increment.
+3. <strong>range(start, stop, step):</strong> Generates a sequence of numbers starting from the \`start\` value, up to (but not including) the \`stop\` value, with the specified \`step\` increment.
 
 The range() function is a useful way to generate a sequence of numbers for iterations and other operations.
 
@@ -465,29 +463,29 @@ The range() function is a useful way to generate a sequence of numbers for itera
 
 A \`for\` loop in Python is used to iterate over a sequence (such as a list, tuple, string, or range) or any other iterable object.
 
-Syntax
+<strong>Syntax</strong>
 
 ```python
 for variable in iterable:
     # Code to be executed in each iteration
 ```
 
-for: It is the keyword that starts the loop.
+<strong>for:</strong> It is the keyword that starts the loop.
 
-variable: This is a variable that takes the value of each item in the iterable during each iteration.
+<strong>variable:</strong> This is a variable that takes the value of each item in the iterable during each iteration.
 
-in: It is the keyword used to specify the iterable.
+<strong>in:</strong> It is the keyword used to specify the iterable.
 
-iterable: This is the collection or sequence of items that the loop will iterate over.
+<strong>iterable:</strong> This is the collection or sequence of items that the loop will iterate over.
 
 Code block: The indented block of code following the \`for\` statement is executed in each iteration, with the \`variable\` taking on the value of the current item from the iterable.
 
 <a id="section-025"></a>
 ## 📘 Break statement:
 
-The \`break\` statement in Python is used to exit or terminate a loop prematurely. It is commonly used within loops, such as \`for\` or \`while\` loops, to immediately stop the loop's execution and exit it, even if the loop's termination condition has not been met.
+The \`break\` statement in Python is <strong>used to exit or terminate a loop prematurely</strong>. It is commonly used within loops, such as \`for\` or \`while\` loops, to immediately stop the loop's execution and exit it, even if the loop's termination condition has not been met.
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 for variable in iterable:
@@ -497,7 +495,7 @@ for variable in iterable:
 
 Or for a while loop:
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 while condition:
@@ -508,9 +506,9 @@ while condition:
 <a id="section-026"></a>
 ## 📘 Continue Statement:
 
-In Python, the \`continue\` statement is used inside loops (like \`for\` and \`while\` loops) to skip the current iteration and proceed to the next iteration of the loop.
+In Python, the \`continue\` statement is <strong>used</strong> inside loops (like \`for\` and \`while\` loops) <strong>to skip the current iteration</strong> and proceed to the next iteration of the loop.
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 for variable in sequence:
@@ -525,9 +523,9 @@ Datatype represents the type of data stored into a variable or memory.
 
 There are two type of datatype:
 
-- Built-in datatype
+- <strong>Built-in datatype</strong>
 
-- User-defined datatype
+- <strong>User-defined datatype</strong>
 
 <a id="section-028"></a>
 ### 🔹 Built-in Datatype:
@@ -558,7 +556,7 @@ It is a datatype represent an object that doesn’t contain any value.(In java w
 <a id="section-030"></a>
 ### 🔹 2. Numeric type /Number:
 
-- Int - Int datatype represent an integer number. integers are zero, positive or negative whole numbers without a fractional part and having unlimited precision, e.g. 0, 100, -10. There is no limit for the size of an int datatype
+- Int - Int datatype represent an integer number. integers are <strong>zero, positive or negative whole numbers without a fractional part</strong> and having unlimited precision, e.g. 0, 100, -10. There is no limit for the size of an int datatype
 
 - Float - Float datatype represent an floating point number. It is a number that contains decimal points. eg: 0.5, 1.23 etc.
 
@@ -569,35 +567,35 @@ It is a datatype represent an object that doesn’t contain any value.(In java w
 <a id="section-031"></a>
 ### 🔹 3. Sequence Type:
 
-- String - String represents a single or group of characters. String are enclosed in single or double quotes eg: “hello”, ‘hello’.
+- String - String represents a single or group of characters. String are <strong>enclosed in single or double</strong> quotes eg: “hello”, ‘hello’.
 
-- List - A list is a group of elements. A list can store different types of elements which can be modified. Lists are dynamic which means size is not fixed. Lists are represented using square brackets\[ \].eg. \[10, -20, 2.3, ‘hello’\].List items are indexed, the first item has index \[0\], the second item has index \[1\] etc. Lists have a defined order, and that order will not change.If we add new items to a list, the new items will be placed at the end of the list. Lists allowed duplicates of data. We can also access data by negative indexing starting from \[-1\],\[-2\] etc.
+- List - A list is a group of elements. A list can store different types of elements which can be modified. <strong>Lists are dynamic</strong> which means <strong>size is not fixed</strong>. Lists are represented using square brackets\[ \].eg. \[10, -20, 2.3, ‘hello’\].List items are indexed, the first item has index \[0\], the second item has index \[1\] etc. Lists have a defined order, and that order will not change.If we add new items to a list, the <strong>new items will be placed at the end of the list</strong>. <strong>Lists allowed duplicates of data</strong>. We can <strong>also access data by negative indexing starting from \[-1\]</strong>,\[-2\] etc.
 
-- Tuple - A tuple contains a group of elements which can be different types. It is similar to List but tuples are read only(immutable) which means we cannot modify its elements. Tuples are represented using parentheses ( ). Tuple allow duplicates.
+- Tuple - A tuple contains a group of elements which can be different types. It is <strong>similar to List but tuples are read only(immutable)</strong> which means we cannot modify its elements. Tuples are represented using parentheses ( ). <strong>Tuple allow duplicates.</strong>
 
-- Range - Range represents a sequence of numbers. The numbers in the range are immutable. Eg: rg =range(5) o/p 01234. The elements can be accessed through indexing.
+- Range - Range represents a sequence of numbers. The <strong>numbers in the range are immutable.</strong> Eg: rg =range(5) o/p 01234. The elements can be accessed through indexing.
 
 <a id="section-032"></a>
 ### 🔹 4. Sets:
 
-- A set is a collection which is unordered, unchangeable\*, and unindexed.
+- <strong>A set is a collection which is unordered, unchangeable\*, and unindexed.</strong>
 
-- \* Note: Set items are unchangeable, but you can remove items and add new items.
+- <strong>\* Note: Set items are unchangeable, but you can remove items and add new items.</strong>
 
-- In sets duplicates are not allowed.
+- In sets <strong>duplicates are not allowed.</strong>
 
-- Sets are written with curly brackets
+- Sets are <strong>written with curly brackets</strong>
 
 <a id="section-033"></a>
 ### 🔹 5. Mapping type/ dict/ dictionary:
 
-- Dictionaries are used to store data values in key:value pairs.
+- Dictionaries are used to <strong>store data values in key:value pairs</strong>.
 
-- A dictionary is a collection which is ordered\*, changeable and do not allow duplicates.As of Python version 3.7, dictionaries are ordered. In Python 3.6 and earlier, dictionaries are unordered.
+- A dictionary is a collection which is ordered\*, changeable and do not allow duplicates.<strong>As of Python version 3.7, dictionaries are ordered. In Python 3.6 and earlier, dictionaries are unordered.</strong>
 
 - Dictionaries are written with curly brackets, and have keys and values:
 
-Note: In python there is no concept of char datatype to represent a single character.
+Note: In python <strong>there is no concept of char datatype to represent a single character</strong>.
 
 <a id="section-034"></a>
 ## 📘 Mutable And Immutable:
@@ -605,28 +603,28 @@ Note: In python there is no concept of char datatype to represent a single chara
 <a id="section-035"></a>
 ### 🔹 Mutable:
 
-In Python, the term "mutable" refers to objects that can be modified or changed after they are created.
+In Python, the term "mutable" refers to <strong>objects that can be modified or changed</strong> after they are created.
 
-- List
+- <strong>List</strong>
 
-- Sets
+- <strong>Sets</strong>
 
-- Dictionaries
+- <strong>Dictionaries</strong>
 
-- User defined Classes
+- <strong>User defined Classes</strong>
 
 <a id="section-036"></a>
 ### 🔹 Immutable:
 
-In Python, "immutable" refers to objects that cannot be modified or changed after they are created.
+In Python, "immutable" refers to objects that <strong>cannot be modified or changed</strong> after they are created.
 
-- Strings
+- <strong>Strings</strong>
 
-- Tuples
+- <strong>Tuples</strong>
 
-- Integers, floats, booleans
+- <strong>Integers, floats, booleans</strong>
 
-- Immutable sets (frozensets):
+- <strong>Immutable sets (frozensets):</strong>
 
 E.g. my\_frozenset = frozenset(\{1, 2, 3\})
 
@@ -635,7 +633,7 @@ E.g. my\_frozenset = frozenset(\{1, 2, 3\})
 
 In Python, a string is a sequence of characters enclosed within either single quotes (\`'\`) or double quotes (\`"\`). Strings are used to represent text or a sequence of characters, and they are one of the fundamental data types in Python.
 
-str datatype represent string datatype
+<strong>str datatype represent string datatype</strong>
 
 <a id="section-038"></a>
 ### 🔹 1. Creating Strings:
@@ -679,11 +677,11 @@ step: An optional parameter indicating the step size, i.e., how many    characte
 <a id="section-042"></a>
 ### 🔹 5. Basic String Operations:
 
-- +: Concatenation
+- <strong>+:</strong> Concatenation
 
-- \*: Repetition
+- <strong>\*:</strong> Repetition
 
-- len(): Returns the length of the string
+- <strong>len():</strong> Returns the length of the string
 
 <a id="section-043"></a>
 ### 🔹 String Method:
@@ -692,71 +690,71 @@ Python provides a wide range of string functions and methods that you can use to
 
 Commonly used string functions and methods:
 
-- str.upper(): Converts the string to uppercase.
+- <strong>str.upper():</strong> Converts the string to uppercase.
 
-- str.lower(): Converts the string to lowercase.
+- <strong>str.lower():</strong> Converts the string to lowercase.
 
-- str.capitalize(): Capitalizes the first character.
+- <strong>str.capitalize():</strong> Capitalizes the first character.
 
-- str.title(): Capitalizes the first character of each word.
+- <strong>str.title():</strong> Capitalizes the first character of each word.
 
-- str.strip(): Removes leading and trailing whitespace. By default it removes all spaces.
+- <strong>str.strip():</strong> Removes leading and trailing whitespace. By default it removes all spaces.
 
-- str.lstrip(): Removes leading whitespace from left.
+- <strong>str.lstrip():</strong> Removes leading whitespace from left.
 
-- str.rstrip(): Removes trailing whitespace from right.
+- <strong>str.rstrip():</strong> Removes trailing whitespace from right.
 
-- str.startswith(substring): Checks if the string starts with a given substring.
+- <strong>str.startswith(substring):</strong> Checks if the string starts with a given substring.
 
-- str.endswith(substring): Checks if the string ends with a given substring.
+- <strong>str.endswith(substring):</strong> Checks if the string ends with a given substring.
 
-- str.replace(old, new): Replaces all occurrences of 'old' with 'new'.
+- <strong>str.replace(old, new):</strong> Replaces all occurrences of 'old' with 'new'.
 
-- str.count(value): count method is a built-in method for sequences such as strings, lists, and tuples. It is used to count the number of occurrences of a specified element within the sequence.
+- <strong>str.count(value):</strong> count method is a built-in method for sequences such as strings, lists, and tuples. It is used to count the number of occurrences of a specified element within the sequence.
 
 - str.find(value, start, end):
 
-The find() method finds the first occurrence of the specified value.
+The find() method <strong>finds the first occurrence</strong> of the specified value.
 
-The find() method returns -1 if the value is not found.
+The find() method <strong>returns -1 if the value is not found</strong>.
 
-The find() method is almost the same as the index()method, the only difference is that the index() method raises an exception if the value is not found.
+The find() method is almost the <strong>same as the index()</strong>method, the <strong>only difference</strong> is that the <strong>index() method raises an exception</strong> if the <strong>value is not</strong> found.
 
-- str.rfind(value, start, end): The rfind() method finds the last occurrence of the specified value.
+- <strong>str.rfind(value, start, end):</strong> The rfind() method <strong>finds the last occurrence</strong> of the specified value.
 
-The rfind() method returns -1 if the value is not found.
+The rfind() method <strong>returns -1 if the value is not found</strong>.
 
-The rfind() method is almost the same as the rindex()method, the only difference is that the rindex() method raises an exception if the value is not found.
+The rfind() method is almost the <strong>same as the rindex()</strong>method, the <strong>only difference</strong> is that the rindex() method <strong>raises an exception</strong> if the <strong>value is not</strong> found.
 
-- str.split(delimiter, maxsplit):
+- <strong>str.split(delimiter, maxsplit):</strong>
 
-Splits the string into a list of substrings using the delimiter.
+<strong>Splits the string into a list of substrings using the delimiter.</strong>
 
-delimiter is the character or substring at which the string should be split. It is an optional parameter, and if not provided, it defaults to splitting at whitespace (spaces, tabs, and newline characters).
+<strong>delimiter is the character or substring at which the string should be split.</strong> It is an optional parameter, and if not provided, it <strong>defaults to splitting at whitespace</strong> (spaces, tabs, and newline characters).
 
-maxsplit is also an optional parameter that determines the maximum number of splits to make. If not provided, or set to -1, it will split the string as many times as possible.
+maxsplit is also an optional parameter that <strong>determines the maximum number of splits</strong> to make. <strong>If not provided, or set to -1, it will split the string as many times as possible.</strong>
 
-- separator\_string.join(iterable):
+- <strong>separator\_string.join(iterable):</strong>
 
-The join method in Python is used to concatenate elements of an iterable (e.g., a list, tuple, or string) into a single string, using a specified separator. It is the inverse operation of the split method.
+The join method in Python is used to <strong>concatenate elements of an iterable (e.g., a list, tuple, or string) into a single string</strong>, using a specified separator. It is the <strong>inverse operation of the split method.</strong>
 
-separator\_string is the string that you want to use as a separator between the elements of the iterable.
+<strong>separator\_string</strong> is the string that you want to use as a separator between the elements of the iterable.
 
-iterable is the collection of elements you want to join together.
+<strong>iterable</strong> is the collection of elements you want to join together.
 
-- str.isdigit(): Checks if the string consists of only digits.
+- <strong>str.isdigit():</strong> Checks if the string consists of only digits.
 
-- str.isalpha(): Checks if the string consists of only alphabetic characters.
+- <strong>str.isalpha():</strong> Checks if the string consists of only alphabetic characters.
 
-- str.isalnum(): Checks if the string consists of alphanumeric characters.
+- <strong>str.isalnum():</strong> Checks if the string consists of alphanumeric characters.
 
-- str.islower(): Checks if all characters are lowercase.
+- <strong>str.islower():</strong> Checks if all characters are lowercase.
 
-- str.isupper(): Checks if all characters are uppercase.
+- <strong>str.isupper():</strong> Checks if all characters are uppercase.
 
-- str.isnumeric(): Checks if the string consists of only numeric characters, also consider numeric data from the other language.
+- <strong>str.isnumeric():</strong> Checks if the string consists of only numeric characters, also consider numeric data from the other language.
 
-- string.swapcase(): Built-in string method that is used to swap the case of each character in a string. It converts lowercase characters to uppercase and uppercase characters to lowercase while leaving non-alphabetic characters unchanged.
+- <strong>string.swapcase():</strong> Built-in string method that is used to swap the case of each character in a string. It <strong>converts lowercase characters to uppercase and uppercase characters to lowercase while leaving non-alphabetic characters unchanged</strong>.
 
 <a id="section-044"></a>
 ## 📘 Function:
@@ -769,12 +767,12 @@ Function is a block of organized, reusable code that performs a specific task. I
 <a id="section-046"></a>
 ### 🔹 Built-in Functions:
 
-Python provides a set of built-in functions that are always available for you to use. Examples include \`print()\`, \`len()\`, \`input()\`, and \`type()\`. These functions serve general purposes and are part of the Python standard library.
+Python provides a set of built-in functions that are always available for you to use. Examples include <strong>\`print()\`, \`len()\`, \`input()\`, and \`type()\`</strong>. These functions serve general purposes and are part of the Python standard library.
 
 <a id="section-047"></a>
 ### 🔹 User-Defined Functions:
 
-You can create your own functions using the \`def\` keyword. These functions are defined by you to perform specific tasks as needed in your program. User-defined functions allow you to encapsulate logic and promote code reusability.
+You can create your own functions using the \`<strong>def</strong>\` keyword. These functions are defined by you to perform specific tasks as needed in your program. User-defined functions allow you to encapsulate logic and promote code reusability.
 
 <a id="section-048"></a>
 ### 🔹 1. Function Definition:
@@ -786,28 +784,26 @@ def function_name(parameters):
     # ...
 ```
 
-def: This keyword is used to define a function.
+<strong>def:</strong> This keyword is used to define a function.
 
-function\_name: Giving valid name to the function, by which we can know which operation it can perform
+<strong>function\_name:</strong> Giving valid name to the function, by which we can know which operation it can perform
 
-parameters: This is a list of input arguments that the function expects. Parameters are enclosed in parentheses and separated by commas. You can have zero or more parameters.
+<strong>parameters</strong>: This is a list of input arguments that the function expects. Parameters are enclosed in parentheses and separated by commas. You can have zero or more parameters.
 
-"""Optional docstring""":To describe what the function does. It's good practice to provide clear and informative documentation for your functions.
+<strong>"""Optional docstring"""</strong>:To describe what the function does. It's good practice to provide clear and informative documentation for your functions.
 
-\# Function code: This is the block of code that performs the task or operation of the function. It should be indented under the \`def\` statement.
+<strong>\# Function code</strong>: This is the block of code that performs the task or operation of the function. It should be indented under the \`<strong>def</strong>\` statement.
 
 <a id="section-049"></a>
 ### 🔹 2. Function Call:
 
 To use the function, you call it by its name, passing any required arguments:
 
-```python
-print( function_name(arguments))
-```
+<pre lang="python"><code><strong>print( function_name(arguments))</strong></code></pre>
 
-function\_name: Replace this with the actual name of your function.
+<strong>function\_name</strong>: Replace this with the actual name of your function.
 
-arguments: Provide the values that correspond to the parameters defined in the function. If the function doesn't have any parameters, you can call it without any arguments.
+<strong>arguments:</strong> Provide the values that correspond to the parameters defined in the function. If the function doesn't have any parameters, you can call it without any arguments.
 
 <a id="section-050"></a>
 ## 📘 Parameter And Argument:
@@ -837,7 +833,7 @@ Nested functions in Python refer to defining one function within another functio
 <a id="section-054"></a>
 ## 📘 Passing function as a parameter:
 
-In Python, you can pass a function as a parameter to another function, which allows you to create more flexible and reusable code. Functions that accept other functions as arguments are often referred to as higher-order functions.
+In Python, you can pass a function as a parameter to another function, which allows you to create more flexible and reusable code. <strong>Functions that accept other functions as arguments are often referred to as higher-order functions.</strong>
 
 <a id="section-055"></a>
 ## 📘 Argument:
@@ -879,7 +875,7 @@ In Python, actual arguments can take various forms, depending on the specific ne
 
 - Positional arguments are the most common type of actual arguments in Python.
 
-- They are matched to formal parameters based on their position in the function or method call.
+- They are <strong>matched to formal parameters based on their position in the function or method call</strong>.
 
 <a id="section-061"></a>
 ### 🔹 2. Keyword Arguments:
@@ -898,21 +894,21 @@ In Python, actual arguments can take various forms, depending on the specific ne
 <a id="section-063"></a>
 ### 🔹 4. Variable length argument:( \*args (Arbitrary Positional Arguments) ):
 
-- The \`\*args\` parameter allows a function to accept an arbitrary number of positional arguments as a tuple.
+- The \`\*args\` parameter allows a function to accept an arbitrary number of <strong>positional arguments as a tuple.</strong>
 
-- You can use \`\*args\` when you want to handle an unspecified number of non-keyword arguments.
+- You can use \`\*args\` when you want to <strong>handle an unspecified number of non-keyword arguments.</strong>
 
 <a id="section-064"></a>
 ### 🔹 5.Keyword Variable length argument: (\*\* kwargs (Arbitrary Keyword Arguments) ):
 
-- The \`kwargs\` parameter allows a function to accept an arbitrary number of keyword arguments as a dictionary.
+- The \`kwargs\` parameter allows a function to accept an arbitrary number of keyword <strong>arguments as a dictionary.</strong>
 
-- You can use \`kwargs\` when you want to handle an unspecified number of keyword arguments.
+- You can use \`kwargs\` when you want to <strong>handle an unspecified number of keyword arguments.</strong>
 
 <a id="section-065"></a>
 ## 📘 Lambda Function:
 
-In Python, an anonymous function is also known as a lambda function. Lambda functions are small, unnamed functions that can have any number of arguments but can only have one expression. They are often used for short, simple operations that can be defined in a single line of code.
+In Python, an anonymous function is also known as a lambda function. Lambda functions are small, unnamed functions that <strong>can have any number of arguments but can only have one expression.</strong> They are often used for short, simple operations that can be defined in a single line of code.
 
 Syntax:
 
@@ -931,37 +927,37 @@ Syntax :
 outer_lambda = lambda argument1: (lambda argument2: expression)(argument1)
 ```
 
-outer\_lambda is the outer lambda function.
+<strong>outer\_lambda</strong> is the outer lambda function.
 
-argument1 is the argument for the outer lambda function.
+<strong>argument1</strong> is the argument for the outer lambda function.
 
-argument2 is the argument for the inner lambda function.
+<strong>argument2</strong> is the argument for the inner lambda function.
 
-expression is the code or expression that the inner lambda function operates on.
+<strong>expression</strong> is the code or expression that the inner lambda function operates on.
 
 <a id="section-067"></a>
 ## 📘 Local variable:
 
-In Python, a local variable is a variable that is defined within a specific scope, such as within a function or a block of code. Local variables have limited visibility, and they are only accessible within the scope in which they are defined.
+In Python, a local variable is a variable that is defined within a specific scope, such as within a function or a block of code. Local variables have limited visibility, and <strong>they are only accessible within the scope in which they are defined</strong>.
 
-If you try to access it outside the function, it will result in a NameError because the variable is out of scope.
+If you try to access it outside the function, it will <strong>result in a NameError</strong> because the variable is out of scope.
 
 <a id="section-068"></a>
 ## 📘 Global Variable:
 
-Variables defined in the global scope are accessible from anywhere within the script or module. They are not confined to any specific function or code block and can be used globally throughout the program.
+Variables defined in the <strong>global scope are accessible from anywhere within the script or module.</strong> They are not confined to any specific function or code block and can be used globally throughout the program.
 
 <a id="section-069"></a>
 ## 📘 Global keyword:
 
-In Python, the global keyword is used to indicate that a variable declared within a function should be treated as a global variable rather than a local variable. When you create a variable inside a function without using the
+In Python, the <strong>global keyword</strong> is used to indicate that a variable <strong>declared within a function should be treated as a global variable rather than a local variable.</strong> When you create a variable inside a function without using the
 
 global keyword, it is considered a local variable, which means it is only accessible within that function's scope.
 
 <a id="section-070"></a>
 ## 📘 Globals Function:
 
-In Python, the globals() function is a built-in function that returns a dictionary representing the current global symbol table. This dictionary contains all global variables and their values in the current module, including both variables and functions.
+In Python, the <strong>globals() function</strong> is a built-in function that <strong>returns a dictionary representing the current global symbol table</strong>. This dictionary contains all global variables and their values in the current module, including both variables and functions.
 
 <a id="section-071"></a>
 ## 📘 Recursive function:
@@ -970,18 +966,18 @@ A recursive function in programming is a function that calls itself to solve a p
 
 In a recursive function, there are typically two parts:
 
-- Base Case: This is the condition under which the recursion stops. When the base case is met, the function returns a specific value without making another recursive call.
+- <strong>Base Case:</strong> This is the condition under which the recursion stops. When the base case is met, the function returns a specific value without making another recursive call.
 
-- Recursive Case: This is where the function calls itself with modified arguments to solve a smaller instance of the same problem. The idea is that each recursive call gets closer to the base case, and eventually, the base case is reached.
+- <strong>Recursive Case:</strong> This is where the function calls itself with modified arguments to solve a smaller instance of the same problem. The idea is that each recursive call gets closer to the base case, and eventually, the base case is reached.
 
 <a id="section-072"></a>
 ## 📘 Decorator:
 
-A decorator in Python is a design pattern and a powerful feature that allows you to modify or extend the behavior of functions or methods without changing their source code.
+A decorator in Python is a design pattern and a powerful feature that allows you to <strong>modify or extend the behavior of functions or methods without changing their source code</strong>.
 
 Decorators are implemented as functions that take another function as an argument, extend the behavior of that function, and then return the original or a modified function.
 
-Decorators are often denoted with the "@" symbol in Python.
+Decorators are often <strong>denoted with the "@" symbol</strong> in Python.
 
 <a id="section-073"></a>
 ## 📘 List:
@@ -1001,61 +997,61 @@ In Python, a list is a data structure that allows you to store a collection of i
 
 Python provides a variety of built-in methods for working with lists. Here's a list of some commonly used list methods:
 
-1. append(x): Adds an element \`x\` to the end of the list.
+1. <strong>append(x):</strong> Adds an element \`x\` to the end of the list.
 
-2. extend(iterable): Appends all the elements from an iterable (e.g.,  another list) to the end of the list.
+2. <strong>extend(iterable):</strong> Appends all the elements from an iterable (e.g.,  another list) to the end of the list.
 
-3. insert(i, x): Inserts element \`x\` at index \`i\`,and moves the current element forward but does not replace the elements.
+3. <strong>insert(i, x):</strong> Inserts element \`x\` at index \`i\`,and moves the current element forward but does not replace the elements.
 
-4. remove(x): Removes the first occurrence of element \`x\` from the list.
+4. <strong>remove(x):</strong> Removes the first occurrence of element \`x\` from the list.
 
-5. pop(\[i\]): Removes and returns the element at index \`i\`. If \`i\` is not specified, it removes and returns the last element.
+5. <strong>pop(\[i\]):</strong> Removes and returns the element at index \`i\`. If \`i\` is not specified, it removes and returns the last element.
 
-6. clear(): Removes all elements from the list, making it empty.
+6. <strong>clear():</strong> Removes all elements from the list, making it empty.
 
-7. index(x\[, start\[, end\]\]): Returns the index of the first occurrence of element \`x\` within the specified slice \`\[start:end\]\`. Raises a \`ValueError\` if \`x\` is not found.
+7. <strong>index(x\[, start\[, end\]\]):</strong> Returns the index of the first occurrence of element \`x\` within the specified slice \`\[start:end\]\`. Raises a \`ValueError\` if \`x\` is not found.
 
-8. count(x): Returns the number of times element \`x\` appears in the list.
+8. <strong>count(x):</strong> Returns the number of times element \`x\` appears in the list.
 
-9. sort(key=None, reverse=False): Sorts the list in ascending order. You can customize the sorting behavior using the \`key\` function and specify \`reverse=True\` for descending order.
+9. <strong>sort(key=None, reverse=False):</strong> Sorts the list in ascending order. You can customize the sorting behavior using the \`key\` function and specify \`reverse=True\` for descending order.
 
-10. reverse(): Reverses the order of elements in the list.
+10. <strong>reverse():</strong> Reverses the order of elements in the list.
 
-11. copy(): Returns a shallow copy of the list (a new list with the same elements).
+11. <strong>copy():</strong> Returns a shallow copy of the list (a new list with the same elements).
 
-12. len(): Returns the number of elements in the list.
+12. <strong>len():</strong> Returns the number of elements in the list.
 
 <a id="section-075"></a>
 ## 📘 Slicing of List:
 
 In Python, slicing is a way to extract a portion of a list, string, or other sequence types.
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 my_list[start:stop:step]
 ```
 
-start: The index where the slice begins (inclusive).
+<strong>start:</strong> The index where the slice begins (inclusive).
 
-stop: The index where the slice ends (exclusive).
+<strong>stop:</strong> The index where the slice ends (exclusive).
 
-step: The step or increment between elements in the slice (default is 1).
+<strong>step:</strong> The step or increment between elements in the slice (default is 1).
 
 <a id="section-076"></a>
 ## 📘 Concatenation of list:
 
-In Python, you can concatenate lists using the + operator or by using the extend() method.
+In Python, you can concatenate lists <strong>using the + operator</strong> or by using the <strong>extend() method.</strong>
 
 <a id="section-077"></a>
 ## 📘 Nested List:
 
-In Python, a nested list is a list that appears as an element in another list. This means you have lists within lists. Each inner list is considered a separate element of the outer list.
+In Python, a nested list is a list <strong>that appears as an element in another list</strong>. This means you have lists within lists. <strong>Each inner list is considered a separate element of the outer list</strong>.
 
 <a id="section-078"></a>
 ## 📘 List Function:
 
-There is also a built-in list() function in Python. This function can be used to convert other iterable objects (like strings, tuples, or sets) into a list.
+There is also a <strong>built-in list()</strong> function in Python. This function can be used <strong>to convert other iterable objects (like strings, tuples, or sets) into a list.</strong>
 
 <a id="section-079"></a>
 ## 📘 Tuple:
@@ -1065,7 +1061,7 @@ There is also a built-in list() function in Python. This function can be used to
 
 - A tuple is a collection data type that is similar to a list.
 
-- It is defined using parentheses ().
+- It is defined using <strong>parentheses ()</strong>.
 
 ```python
 my_tuple = (1, 2, 3, 'a', 'b')
@@ -1076,7 +1072,7 @@ my_tuple = (1, 2, 3, 'a', 'b')
 
 - Tuples are immutable, meaning their elements cannot be changed or modified after creation.
 
-- Once a tuple is defined, you cannot add, remove, or modify elements.
+- <strong>Once a tuple is defined, you cannot add, remove, or modify elements.</strong>
 
 <a id="section-082"></a>
 ### 🔹 3. Mixed Data Types:
@@ -1115,64 +1111,60 @@ mixed_tuple = (1, 'two', 3.0, [4, 5])
 <a id="section-086"></a>
 ### 🔹 Tuple method:
 
-Tuples in Python have two built-in methods: count() and index().
+Tuples in Python have two built-in methods: <strong>count() and index().</strong>
 
 <a id="section-087"></a>
 ### 🔹 1. count() method:
 
-The \`count()\` method returns the number of occurrences of a specified element in the tuple.
+The \`count()\` method <strong>returns the number of occurrences</strong> of a specified element in the tuple.
 
-Syntax:
+<strong>Syntax:</strong>
 
-```python
-tuple.count(element)
-```
+<pre lang="python"><code><strong>tuple.count(element)</strong></code></pre>
 
 <a id="section-088"></a>
 ### 🔹 2. index() method:
 
-The \`index()\` method returns the index of the first occurrence of a specified element in the tuple.
+The \`index()\` method <strong>returns the index of the first occurrence</strong> of a specified element in the tuple.
 
 Syntax:
 
-```python
-tuple.index(element[, start[, end]])
-```
+<pre lang="python"><code><strong>tuple.index(element[, start[, end]])</strong></code></pre>
 
-element: The element to search for in the tuple.
+<strong>element:</strong> The element to search for in the tuple.
 
-start (optional): The index from which the search begins. Default is 0.
+<strong>start (optional):</strong> The index from which the search begins. Default is 0.
 
-end (optional): The index at which the search ends. Default is the end of the tuple.
+<strong>end (optional):</strong> The index at which the search ends. Default is the end of the tuple.
 
 Note: If the specified element is not found in the tuple, both \`count()\` and \`index()\` methods will raise a \`ValueError\`. To avoid this, you can check the presence of an element using the \`in\` operator before using these methods.
 
 <a id="section-089"></a>
 ## 📘 Set:
 
-In Python, a set is an unordered and mutable collection of unique elements.
+In Python, a set is an <strong>unordered and mutable collection of unique elements</strong>.
 
-1. Unordered: The elements in a set do not have a specific order. Unlike lists, you cannot access elements by index in a set.
+1. <strong>Unordered:</strong> The elements in a set do not have a specific order. Unlike lists, you <strong>cannot access elements by index</strong> in a set.
 
-2. Mutable: You can add and remove elements from a set. This allows you to modify the content of a set after its creation.
+2. <strong>Mutable:</strong> You can add and remove elements from a set. This allows you to modify the content of a set after its creation.
 
-3. Unique Elements: A set does not allow duplicate elements. If you try to add an element that already exists in the set, it won't be added again.
+3. <strong>Unique Elements:</strong> A set does not allow duplicate elements. If you try to add an element that already exists in the set, it won't be added again.
 
-4. Syntax: Sets are defined using curly braces \`\{\}\` or the \`set()\` constructor. For example:
+4. <strong>Syntax</strong>: Sets are <strong>defined using curly braces \`\{\}\` or the \`set()\`</strong> constructor. For example:
 
 ```python
 my_set = {1, 2, 3, 4, 5}
 ```
 
-5. Creating an Empty Set: An empty set can be created using \`set()\`:
+5. <strong>Creating an Empty Set:</strong> An empty set can be created using \`set()\`:
 
 ```python
 empty_set = set()
 ```
 
-6. Common Operations: Sets support various operations inspired by mathematical set theory, including union, intersection, difference, and symmetric difference.
+6. <strong>Common Operations:</strong> Sets support various operations inspired by mathematical set theory, including <strong>union, intersection, difference, and symmetric difference.</strong>
 
-7. Use Cases: Sets are useful when dealing with collections of unique elements, such as removing duplicates from a list, checking for membership, or performing set operations.
+7. <strong>Use Cases:</strong> Sets are useful when dealing with collections of unique elements, such as removing duplicates from a list, checking for membership, or performing set operations.
 
 Sets are particularly useful in scenarios where you need to work with unique elements and perform set operations efficiently.
 
@@ -1194,7 +1186,7 @@ The intersection of two sets includes only the common elements between them.
 <a id="section-093"></a>
 ### 🔹 2.1 intersection\_update():
 
-intersection\_update() method is different from the intersection() method, because the intersection() method returns a new set, without the unwanted items, and the intersection\_update() method removes the unwanted items from the original set.
+intersection\_update() method is different from the intersection() method, because the <strong>intersection() method returns a new set, without the unwanted items, and the intersection\_update() method removes the unwanted items from the original set.</strong>
 
 <a id="section-094"></a>
 ### 🔹 3. Difference (- or \`difference()\`):
@@ -1204,7 +1196,7 @@ The difference of two sets includes elements that are in the first set but not i
 <a id="section-095"></a>
 ### 🔹 3.1 difference\_update():
 
-difference\_update() method is different from the difference() method, because the difference() method returns a new set, without the unwanted items, and the difference\_update() method removes the unwanted items from the original set.
+difference\_update() method is different from the difference() method, because the <strong>difference() method returns a new set, without the unwanted items, and the difference\_update() method removes the unwanted items from the original set.</strong>
 
 <a id="section-096"></a>
 ### 🔹 4. Symmetric Difference (^ or \`symmetric\_difference()\`):
@@ -1222,7 +1214,7 @@ The symmetric\_difference\_update() method updates the original set by removing 
 <a id="section-099"></a>
 ### 🔹 subset:-
 
-For two sets A and B, if every element in set A is present in set B, then set A is a subset of set B(A ⊆ B) and B is the superset of
+For two sets A and B, if <strong>every element in set A is present in set B</strong>, then set A is a subset of set B(A ⊆ B) and B is the superset of
 
 set A(B ⊇ A).
 
@@ -1233,7 +1225,7 @@ A ⊆ B, since all the elements in set A are present in set B.
 <a id="section-100"></a>
 ### 🔹 Superset:-
 
-In set theory, a superset is the opposite concept of a subset. If set (A) contains every element of set (B), and possibly more elements, then (A) is considered a superset of (B).
+In set theory, a superset is the opposite concept of a subset. If set (A) contains <strong>every element of set (B), and possibly more elements</strong>, then (A) is considered a superset of (B).
 
 For example, continuing with the previous example:
 
@@ -1256,7 +1248,7 @@ Check if one set is a superset of another.
 <a id="section-103"></a>
 ### 🔹 7. Disjoint Sets:
 
-Two sets are disjoint sets if there are no common elements in both sets.
+Two sets are disjoint sets <strong>if there are no common elements in both sets.</strong>
 
 Example: A = \{1,2,3,4\} B = \{7,8,9,10\}. Here, set A and set B are disjoint sets.
 
@@ -1266,29 +1258,29 @@ Example: A = \{1,2,3,4\} B = \{7,8,9,10\}. Here, set A and set B are disjoint se
 <a id="section-105"></a>
 ### 🔹 1. add(element):
 
-The add() method adds a single element to the set.
+The add() method <strong>adds a single element</strong> to the set.
 
-If the element already exists, the add() method does not add the element.
+If the element <strong>already exists,</strong> the add() method <strong>does not add</strong> the element.
 
 <a id="section-106"></a>
 ### 🔹 2.  update(iterable):
 
-Adds multiple elements from an iterable (list, tuple, set, etc.) to the set.
+<strong>Adds multiple elements</strong> from an iterable (list, tuple, set, etc.) to the set.
 
 <a id="section-107"></a>
 ### 🔹 3. remove(element):
 
-Removes the specified element from the set. Raises an error if the element is not present.
+<strong>Removes the specified element</strong> from the set. <strong>Raises an error if</strong> the element is <strong>not present.</strong>
 
 <a id="section-108"></a>
 ### 🔹 4. discard(element):
 
-Removes the specified element from the set if it is present. Does not raise an error if the element is not found.
+<strong>Removes the specified element</strong> from the set if it is present. <strong>Does not raise an error if the element is not found.</strong>
 
 <a id="section-109"></a>
 ### 🔹 5. pop():
 
-The pop() method removes and returns a random item from the set. Raises an error if the set is empty.
+The pop() <strong>method removes and returns a random item</strong> from the set. Raises an error if the set is empty.
 
 <a id="section-110"></a>
 ## 📘 Copy and Clear method:
@@ -1306,7 +1298,7 @@ The clear() method removes all elements in a set.
 <a id="section-113"></a>
 ## 📘 Dictionary:
 
-A dictionary in Python is an ordered collection of key-value pairs. Each key must be unique, and it is associated with a corresponding value. Dictionaries are created using curly braces \{\} or the dict() constructor.
+A dictionary in Python is an <strong>ordered collection of key-value pairs. Each key must be unique</strong>, and it is associated with a corresponding value. Dictionaries are <strong>created using curly braces \{\} or the dict() constructor.</strong>
 
 <a id="section-114"></a>
 ## 📘 Rules for defining a dictionaries:
@@ -1314,11 +1306,11 @@ A dictionary in Python is an ordered collection of key-value pairs. Each key mus
 <a id="section-115"></a>
 ### 🔹 1. Enclosure with Curly Braces (\`\{\}\`):
 
-Dictionaries are defined using ‘curly braces’.
+Dictionaries are defined using <strong>‘curly braces’</strong>.
 
-Each key-value pair is separated by a colon ‘:’
+Each key-value pair is separated by a colon <strong>‘:’</strong>
 
-Syntax:
+<strong>Syntax</strong>:
 
 ```python
 {key1: value1, key2: value2, ...}
@@ -1327,12 +1319,12 @@ Syntax:
 <a id="section-116"></a>
 ### 🔹 2. Keys are Unique:
 
-Every key in a dictionary must be unique. If you try to assign a value to an existing key, it will overwrite the previous value associated with that key.
+Every key in a dictionary must be unique. If you <strong>try to assign a value to an existing key, it will overwrite the previous value</strong> associated with that key.
 
 <a id="section-117"></a>
 ### 🔹 3. Keys are Immutable:
 
-Keys must be of an immutable data type (e.g., strings, numbers, or tuples). Lists and other dictionaries are not allowed as keys.
+Keys must be of an immutable data type (e.g., <strong>strings, numbers, or tuples).</strong> Lists and other dictionaries are not allowed as keys.
 
 <a id="section-118"></a>
 ### 🔹 4. Key-Value Pairs:
@@ -1342,7 +1334,7 @@ Dictionaries consist of key-value pairs separated by a colon (\`:\`). Each key i
 <a id="section-119"></a>
 ### 🔹 5. Order (Python 3.7 and later):
 
-Starting from Python 3.7, dictionaries maintain the order in which items were inserted. This means that when you iterate over the dictionary, the order of items will be preserved.
+Starting <strong>from Python 3.7, dictionaries maintain the order in which items were inserted.</strong> This means that when you iterate over the dictionary, the order of items will be preserved.
 
 <a id="section-120"></a>
 ### 🔹 6. Accessing Values:
@@ -1375,7 +1367,7 @@ my_dict.clear()
 <a id="section-124"></a>
 ### 🔹 2.copy():
 
-The copy() method in Python is used to create a shallow copy of a dictionary. A shallow copy means that a new dictionary is created, but the keys and values inside the new dictionary are references to the same objects as the keys and values in the original dictionary.
+The copy() method in Python is used to create a shallow copy of a dictionary. A <strong>shallow copy</strong> means that <strong>a new dictionary is created</strong>, but the <strong>keys and values inside the new dictionary are references to the same objects as the keys and values in the original dictionary</strong>.
 
 Syntax:
 
@@ -1386,9 +1378,9 @@ copied_dict = original_dict.copy()
 <a id="section-125"></a>
 ### 🔹 3.fromkeys():
 
-The fromkeys() method creates a new dictionary with keys from a given iterable and values set to a default value.
+The fromkeys() method <strong>creates a new dictionary with keys from a given iterable</strong> and values set to a default value.
 
-Here, iterable is the iterable (list, tuple, etc.) from which keys will be taken, and value is the default value to be set for all keys. If value is not provided, it defaults to None.
+Here, iterable is the <strong>iterable (list, tuple, etc.)</strong> from which keys will be taken, and <strong>value is the default value to be set for all keys</strong>. If value is <strong>not provided, it defaults to None.</strong>
 
 Syntax:
 
@@ -1399,9 +1391,9 @@ dict.fromkeys(iterable, value)
 <a id="section-126"></a>
 ### 🔹 4.get():
 
-The get() method retrieves the value associated with a specified key. It provides a way to safely access dictionary elements without raising a KeyError if the key is not present.
+The get() method <strong>retrieves the value associated with a specified key.</strong> It provides a way to safely access dictionary elements <strong>without raising a KeyError if the key is not present.</strong>
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 dictionary.get(key, default)
@@ -1414,7 +1406,7 @@ dictionary.get(key, default)
 <a id="section-127"></a>
 ### 🔹 5.items():
 
-The items() method returns a view of the dictionary's key-value pairs as tuples. Each tuple contains a pair of the key and its corresponding value.
+The items() method <strong>returns</strong> a view of the dictionary's <strong>key-value pairs as tuples</strong>. <strong>Each tuple contains a pair of the key and its corresponding value.</strong>
 
 This view object can be converted to a list or used in various iterations.
 
@@ -1443,9 +1435,9 @@ keys_view = my_dict.values()
 <a id="section-130"></a>
 ### 🔹 8.pop():
 
-The pop() method removes and returns the value associated with a specified key from a dictionary. If the key is not found, it raises a KeyError or returns a specified default value if provided.
+The pop() method <strong>removes and returns the value</strong> associated with a specified key from a dictionary. If the <strong>key is not found, it raises a KeyError or returns a specified default value if provided.</strong>
 
-syntax:
+<strong>syntax:</strong>
 
 ```python
 pop(key, default=None):
@@ -1469,9 +1461,9 @@ removed_item = my_dict.popitem()
 <a id="section-132"></a>
 ### 🔹 10.setdefault():
 
-setdefault() method gets the value of a key from a dictionary. If the key is present in the dictionary, it returns the corresponding value. If the key is not present, it inserts the key with a specified default value and returns that value.
+setdefault() method gets the value of a key from a dictionary. If the <strong>key is present</strong> in the dictionary, it <strong>returns</strong> the corresponding <strong>value</strong>. If the <strong>key is not present, it inserts the key with a specified default value</strong> and returns that value.
 
-syntax:
+<strong>syntax:</strong>
 
 ```python
 dictionary.setdefault(key, default_value)
@@ -1484,11 +1476,11 @@ dictionary.setdefault(key, default_value)
 <a id="section-133"></a>
 ### 🔹 11.update():
 
-The update() method inserts the specified items to the dictionary.
+The update() method <strong>inserts the specified items</strong> to the dictionary.
 
-The specified items can be a dictionary, or an iterable object with key value pairs.
+The specified items can be a dictionary, <strong>or an iterable object</strong> with key value pairs.
 
-If a key already exists in the original dictionary, its value is updated; otherwise, a new key-value pair is added.
+<strong>If a key already exists in the original dictionary, its value is updated; otherwise, a new key-value pair is added.</strong>
 
 Syntax:
 
@@ -1499,7 +1491,7 @@ dictionary.update({key:value})
 <a id="section-134"></a>
 ## 📘 List Comprehension:
 
-List comprehension is a concise way to create lists in Python. It allows you to create a new list by specifying the elements you want to include, often in a single line of code. List comprehensions are both expressive and efficient, making your code more readable and concise.
+List comprehension is a <strong>concise way to create lists in Python</strong>. It allows you to <strong>create a new list by specifying the elements you want to include, often in a single line of code.</strong> List comprehensions are both expressive and efficient, making your code more readable and concise.
 
 Syntax:
 
@@ -1507,18 +1499,18 @@ Syntax:
 new_list = [expression for item in iterable if condition]
 ```
 
-- expression: The expression to be evaluated and included in the new list.
+- <strong>expression:</strong> The expression to be evaluated and included in the new list.
 
-- item: The variable representing each item in the iterable.
+- <strong>item:</strong> The variable representing each item in the iterable.
 
-- iterable: The sequence (e.g., list, tuple, string, etc.) to iterate over.
+- <strong>iterable:</strong> The sequence (e.g., list, tuple, string, etc.) to iterate over.
 
-- condition (optional): An optional condition that filters elements based on a specified criterion.
+- <strong>condition (optional):</strong> An optional condition that filters elements based on a specified criterion.
 
 <a id="section-135"></a>
 ### 🔹 Nested If statement:
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 new_list = [expression for item in iterable if condition1 if condition2 ...]
@@ -1527,7 +1519,7 @@ new_list = [expression for item in iterable if condition1 if condition2 ...]
 <a id="section-136"></a>
 ### 🔹 If else statement:
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 new_list = [result_if_true if condition else result_if_false for item in iterable]
@@ -1536,7 +1528,7 @@ new_list = [result_if_true if condition else result_if_false for item in iterabl
 <a id="section-137"></a>
 ### 🔹 Nested For loop Statement:
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 new_list = [expression for outer_item in outer_iterable for inner_item in inner_iterable if condition]
@@ -1545,35 +1537,35 @@ new_list = [expression for outer_item in outer_iterable for inner_item in inner_
 <a id="section-138"></a>
 ## 📘 Higher order Function:
 
-Higher-order functions in Python are functions that take one or more functions as arguments or return a function as a result.
+Higher-order functions in Python <strong>are functions that take one or more functions as arguments</strong> or return a function as a result.
 
 <a id="section-139"></a>
 ### 🔹 1.map():
 
-The map() function in Python is a built-in function that applies a specified function to all items in an iterable (such as a list, tuple, or string) and returns an iterator that produces the results. It provides a concise way to perform operations on each element of a collection without the need for explicit loops.
+The <strong>map()</strong> function in Python is a built-in function that <strong>applies a specified function to all items in an iterable (such as a list, tuple, or string) and returns an iterator that produces the results.</strong> It <strong>provides a concise way to perform operations</strong> on each element of a collection without the need for explicit loops.
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 map(function, tierable, ...)
 ```
 
-function: The function to apply to each item in the iterable.
+<strong>function:</strong> The function <strong>to apply to each item in the iterable</strong>.
 
-iterable: One or more iterables (e.g., lists, tuples) whose elements will be processed by the function.
+<strong>iterable:</strong> One or more iterables (e.g., lists, tuples) whose elements will be processed by the function.
 
-Note:
+<strong>Note:</strong>
 
-- The \`map()\` function returns an iterator, so you often need to convert it to a list or another iterable type to see the results.
+- The \`map()\` function <strong>returns an iterator</strong>, so you often <strong>need to convert it to a list or another iterable type</strong> to see the results.
 
-- map() can accept multiple iterable arguments. In this case, the provided function must take as many arguments as there are iterables.
+- map() <strong>can accept multiple iterable arguments</strong>. In this case, the provided function must take as many arguments as there are iterables.
 
-- The function provided to \`map()\` can be a built-in function, a user-defined function, or a lambda function.
+- The <strong>function provided</strong> to \`map()\` <strong>can be a built-in function, a user-defined function, or a lambda function.</strong>
 
 <a id="section-140"></a>
 ### 🔹 2.filter():
 
-The \`filter()\` function in Python is a built-in function used for filtering elements of an iterable (e.g., a list) based on a specified function called a "predicate." The \`filter()\` function returns an iterator containing the elements from the iterable for which the predicate returns \`True\`.
+The \`filter()\` function in Python is a built-in function <strong>used for filtering elements of an iterable (e.g., a list) based on a specified function</strong> called a "predicate." The \`filter()\` <strong>function returns an iterator</strong> containing the elements from the iterable <strong>for which the predicate returns \`True\`.</strong>
 
 Syntax:
 
@@ -1581,24 +1573,24 @@ Syntax:
 filter(function, iterable)
 ```
 
-function: A function that tests whether each element of an iterable should be included in the result. If \`None\`, it simply returns the elements of the iterable that are true.
+<strong>function:</strong> A function that tests whether each element of an iterable should be included in the result. <strong>If \`None\`, it simply returns the elements of the iterable that are true.</strong>
 
 iterable: The iterable (e.g., list, tuple, string, etc.) whose elements are tested by the function.
 
 <a id="section-141"></a>
 ### 🔹 3.reduce():
 
-The \`reduce()\` function in Python is part of the \`functools\` module and is used to successively apply a function (a function taking two arguments) to the items of an iterable, reducing it to a single cumulative result. It's particularly useful for operations like computing the sum of elements, finding the maximum value, or any other cumulative operation like sum()\`, \`max()\`, or \`min()\`
+The \`reduce()\` function in Python <strong>is part of the \`functools\` module</strong> and is used to successively apply a function (a function taking two arguments) to the items of an iterable, <strong>reducing it to a single cumulative result</strong>. It's particularly useful for operations like computing the <strong>sum of elements, finding the maximum value, or any other cumulative operation like sum()\`, \`max()\`, or \`min()\`</strong>
 
-Syntax:
+<strong>Syntax:</strong>
 
 ```python
 functools.reduce(function, iterable)
 ```
 
-function: The function to apply. It should take two arguments.
+<strong>function:</strong> The function to apply. It should take two arguments.
 
-iterable: The iterable (e.g., list, tuple, etc.) whose elements will be successively combined.
+<strong>iterable:</strong> The iterable (e.g., list, tuple, etc.) whose elements will be successively combined.
 
 <a id="section-142"></a>
 ## 📘 Call by value vs call by reference
@@ -1610,7 +1602,7 @@ Understanding call by value vs call by reference is key to avoiding bugs and wei
 | Call by Value | A copy of the variable is passed to the function. The original is unchanged. |
 | Call by Reference | The actual variable's reference is passed, so changes inside the function affect the original. |
 
-“Mutable objects behave like call by reference, while immutable objects behave like call by value.”
+<strong>“Mutable objects behave like call by reference, while immutable objects behave like call by value.”</strong>
 
 <a id="section-143"></a>
 ### 🔹 Example 1: Immutable (int, str, tuple = Call by Value-like)
